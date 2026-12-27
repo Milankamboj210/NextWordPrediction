@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated datasets and old model artifacts
+models/*.npz
+models/*.pkl
+models/*.pickle
+models/*.keras
+
+# Keep only the final V3 model and tokenizer
+!models/best_lstm_v3_accuracy.keras
+!models/tokenizer_v3.pickle

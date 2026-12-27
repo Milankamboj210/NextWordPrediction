@@ -1,0 +1,5 @@
+tensorflow==2.22.0
+numpy
+pandas
+streamlit==1.68.0
+matplotlib
